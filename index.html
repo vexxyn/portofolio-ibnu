@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <div class="nav-logo mono" id="nav-logo" style="font-family:'Fraunces',serif;"></div>
+    <nav class="nav-links">
+      <a href="#tentang">Tentang</a>
+      <a href="#karya">Karya</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="eyebrow"><span class="dot"></span><span id="hero-status"></span></div>
+    <h1 id="hero-name"></h1>
+    <p class="role mono" id="hero-role"></p>
+    <p class="bio" id="hero-bio"></p>
+  </section>
+
+  <section id="tentang" class="wrap">
+    <div class="section-head"><h2>Tentang</h2></div>
+    <div class="about-grid">
+      <div class="mono" style="font-size:12px;color:var(--ink-soft);text-transform:uppercase;">Profil</div>
+      <div id="about-text"></div>
+    </div>
+  </section>
+
+  <section id="karya" class="wrap">
+    <div class="section-head">
+      <h2>Karya Terpilih</h2>
+      <span class="count mono" id="project-count"></span>
+    </div>
+    <ul class="project-list" id="project-list"></ul>
+  </section>
+
+  <section id="keahlian" class="wrap">
+    <div class="section-head"><h2>Keahlian</h2></div>
+    <div class="skills-wrap" id="skills-wrap"></div>
+  </section>
+
+  <section id="kontak" class="wrap contact">
+    <h2 id="contact-line"></h2>
+    <div class="contact-links" id="contact-links"></div>
+    <div class="foot-row">
+      <span id="foot-name"></span>
+      <span id="foot-year"></span>
+    </div>
+  </section>
+</main>
+
+<div class="preview-float" id="preview-float"><img id="preview-img" src="" alt=""></div>
+
+<!-- data.js berisi SEMUA teks & isi portofolio kamu -->
+<script src="data.js"></script>
+<!-- script.js berisi logika untuk menampilkan data.js ke halaman, tidak perlu diubah -->
+<script src="script.js"></script>
+</body>
+</html>
